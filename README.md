@@ -2,6 +2,8 @@
 
 Windows 托盘式 HTTPS 静态网页服务，支持证书管理、访问记录和开机自启。
 
+[产品介绍与下载](https://ehee123.github.io/Easerv/)
+
 配置保存在 `config.json`，字段使用 `easerv_` 前缀：
 
 - `easerv_web_root`：网页根目录

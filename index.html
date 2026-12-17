@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08110d">
+  <title>EaServ — Windows 静态网站 HTTPS 托管工具</title>
+  <meta name="description" content="EaServ 是轻量的 Windows 托盘式 HTTPS 静态网页服务工具，支持证书管理、访问记录和开机自启。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#" aria-label="EaServ 首页">
+        <img src="./Easerv/assets/easerv.png" alt="" width="36" height="36">
+        <span>EaServ</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">功能</a>
+        <a href="#preview">界面预览</a>
+        <a href="#workflow">使用流程</a>
+      </div>
+      <a class="nav-download" href="./dist/EaServ.exe" download>
+        下载 EXE
+        <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Windows 桌面工具 · v1.1.0</div>
+        <h1>把静态网站，<br><em>变成安全入口。</em></h1>
+        <p class="hero-lede">EaServ 驻留在系统托盘，一键启动、重启和管理本地 HTTPS 服务，让你的网页开发、演示与局域网分享更简单。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="./dist/EaServ.exe" download>
+            免费下载
+            <span class="button-meta">Windows · 24 MB</span>
+          </a>
+          <a class="button button-secondary" href="https://github.com/ehee123/Easerv" target="_blank" rel="noreferrer">
+            查看源码 <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="trust-row">
+          <span><i>✓</i> 无需命令行</span>
+          <span><i>✓</i> 证书管理</span>
+          <span><i>✓</i> 开机自启</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="EaServ 产品界面预览">
+        <div class="status-pill"><span></span> HTTPS 服务运行中</div>
+        <div class="app-window">
+          <div class="window-bar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>https://192.168.1.88:8080</span>
+            <div class="window-lock">⌘</div>
+          </div>
+          <div class="app-body">
+            <aside class="mock-sidebar">
+              <img src="./Easerv/assets/easerv.png" alt="EaServ">
+              <span class="side-line active"></span>
+              <span class="side-line"></span>
+              <span class="side-line"></span>
+              <span class="side-line short"></span>
+            </aside>
+            <div class="mock-content">
+              <div class="mock-heading">
+                <div>
+                  <small>服务概览</small>
+                  <strong>运行正常</strong>
+                </div>
+                <div class="mock-status"><span></span> Live</div>
+              </div>
+              <div class="mock-metrics">
+                <article>
+                  <small>监听端口</small>
+                  <b>8080</b>
+                  <span>HTTPS</span>
+                </article>
+                <article>
+                  <small>活跃连接</small>
+                  <b>24</b>
+                  <span class="positive">+12%</span>
+                </article>
+                <article>
+                  <small>今日访问</small>
+                  <b>1,284</b>
+                  <span class="positive">+8.4%</span>
+                </article>
+              </div>
+              <div class="mock-chart">
+                <div class="chart-head"><small>访问趋势</small><b>实时</b></div>
+                <svg viewBox="0 0 500 150" role="img" aria-label="访问趋势图">
+                  <defs>
+                    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#31b887" stop-opacity=".38"/>
+                      <stop offset="100%" stop-color="#31b887" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="grid" d="M0 40H500M0 80H500M0 120H500"/>
+                  <path class="area" d="M0 118 C40 112,55 92,90 98 S145 74,180 82 S235 60,275 72 S330 40,370 52 S420 28,500 36 L500 150 L0 150 Z"/>
+                  <path class="chart-line" d="M0 118 C40 112,55 92,90 98 S145 74,180 82 S235 60,275 72 S330 40,370 52 S420 28,500 36"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tray-popover">
+          <div class="tray-title">
+            <img src="./Easerv/assets/easerv.png" alt="">
+            <div><strong>EaServ</strong><small>服务运行中</small></div>
+          </div>
+          <div class="tray-actions">
+            <span>打开网页</span><b>↗</b>
+            <span>选择托管目录</span>
+            <span>生成自签证书</span>
+            <span>查看访问日志</span>
+            <span>重启 HTTPS 服务</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-strip" aria-label="适用场景">
+      <p>为本地开发与站点交付而生</p>
+      <div>
+        <span>静态网页</span>
+        <span>局域网演示</span>
+        <span>前端调试</span>
+        <span>证书测试</span>
+        <span>在线交付</span>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">核心能力</span>
+          <h2>本地托管，<br>无需繁琐配置。</h2>
+        </div>
+        <p>EaServ 将证书、服务和日志集中到一个轻量托盘工具里，让你把时间留给真正重要的网页。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-large">
+          <div class="feature-icon">↗</div>
+          <div class="feature-copy">
+            <span>01</span>
+            <h3>托盘常驻</h3>
+            <p>服务运行后静默驻留系统托盘，随时打开网页、重启服务或退出程序。</p>
+          </div>
+          <div class="tray-demo">
+            <div class="tray-demo-icon">
+              <img src="./Easerv/assets/easerv.png" alt="">
+            </div>
+            <div class="tray-demo-menu">
+              <b>打开网页</b>
+              <span>选择托管目录…</span>
+              <span>查看访问日志</span>
+            </div>
+          </div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◇</div>
+          <span>02</span>
+          <h3>证书管理</h3>
+          <p>生成自签证书，支持 SAN、已有证书、PFX/P12 导入与受信任根安装。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◎</div>
+          <span>03</span>
+          <h3>访问洞察</h3>
+          <p>记录访问者、来访时间和停留时长，轻松导出为 CSV 日志。</p>
+        </article>
+        <article class="feature-card accent-card">
+          <div class="feature-icon">⚡</div>
+          <span>04</span>
+          <h3>并发稳健</h3>
+          <p>多线程 HTTP 服务应对浏览器并发加载，并支持开机自动启动。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="preview section" id="preview">
+      <div class="section-heading compact">
+        <div>
+          <span class="kicker">界面预览</span>
+          <h2>简单到，只做必要操作。</h2>
+        </div>
+      </div>
+      <div class="preview-grid">
+        <article class="preview-card main-preview">
+          <div class="preview-toolbar">
+            <div><i></i><i></i><i></i></div>
+            <span>生成自签证书</span>
+          </div>
+          <div class="cert-form">
+            <div class="form-head">
+              <div class="mini-icon">✓</div>
+              <div><small>证书向导</small><strong>创建可信测试入口</strong></div>
+            </div>
+            <label>主机名 <input value="localhost" readonly></label>
+            <label>附加 IP / 域名 <input value="192.168.1.88, easerv.local" readonly></label>
+            <div class="form-row">
+              <label>有效期 <span>365 天</span></label>
+              <label>密钥长度 <span>2048 bit</span></label>
+            </div>
+            <button type="button">生成并应用证书 <span>→</span></button>
+          </div>
+        </article>
+        <article class="preview-card log-preview">
+          <div class="preview-toolbar">
+            <div><i></i><i></i><i></i></div>
+            <span>访问日志</span>
+          </div>
+          <div class="log-table">
+            <div class="log-head"><span>客户端</span><span>访问时间</span><span>停留</span></div>
+            <div class="log-row"><b><i></i> 192.168.1.20</b><span>14:32:08</span><span>02:14</span></div>
+            <div class="log-row"><b><i></i> DESKTOP-JON</b><span>14:31:42</span><span>00:48</span></div>
+            <div class="log-row"><b><i></i> 192.168.1.12</b><span>14:28:16</span><span>05:31</span></div>
+            <div class="log-row"><b><i></i> 192.168.1.36</b><span>14:24:03</span><span>01:07</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow section" id="workflow">
+      <div class="workflow-head">
+        <span class="kicker">开始使用</span>
+        <h2>三步，即刻上线。</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>1</span>
+          <h3>选择目录</h3>
+          <p>指定包含 index.html 的静态网站根目录。</p>
+        </article>
+        <div class="step-line"></div>
+        <article>
+          <span>2</span>
+          <h3>配置证书</h3>
+          <p>生成自签证书，或导入已有 CRT / PFX。</p>
+        </article>
+        <div class="step-line"></div>
+        <article>
+          <span>3</span>
+          <h3>打开网页</h3>
+          <p>通过 HTTPS 地址访问，也可选择开机自启。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta section">
+      <div class="cta-inner">
+        <img src="./Easerv/assets/easerv.png" alt="">
+        <div>
+          <span>为 Windows 开发者与设计师打造</span>
+          <h2>现在就开始托管你的网页。</h2>
+        </div>
+        <a class="button button-light" href="./dist/EaServ.exe" download>免费下载 <b>↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">
+      <img src="./Easerv/assets/easerv.png" alt="" width="32" height="32">
+      <span>EaServ</span>
+    </a>
+    <p>Windows 托盘式 HTTPS 静态网页服务</p>
+    <div>
+      <a href="https://github.com/ehee123/Easerv" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="#features">功能</a>
+      <a href="#preview">预览</a>
+    </div>
+  </footer>
+
+</body>
+</html>
