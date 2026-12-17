@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+*.log.*
+*.csv
+**/config.json
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+/dist/config.json
+/dist/easerv.log*
+/dist/access_log.csv
+/python_installer/
+/pt_server/openssl.exe
+/Easerv/openssl.exe
